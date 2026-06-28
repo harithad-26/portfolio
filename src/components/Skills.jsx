@@ -24,7 +24,9 @@ export default function Skills() {
           <Reveal
             key={group.label}
             delay={i * 100}
-            className="bg-card border border-border rounded-xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-gold"
+            className="bg-card border border-border rounded-xl p-6 transition-colors duration-300 hover:border-gold"
+            whileHover={{ y: -4, transition: { duration: 0.2, ease: "easeOut" } }}
+            whileTap={{ y: -2, transition: { duration: 0.1 } }}
           >
             <h3 className="text-xs uppercase tracking-[1px] font-semibold text-gold mb-4">
               {group.label}

@@ -16,7 +16,9 @@ export default function Certifications() {
           <Reveal
             key={cert}
             delay={i * 100}
-            className="flex items-center gap-3 bg-card border border-border rounded-xl p-5 font-medium text-text transition-all duration-300 hover:translate-x-1 hover:border-gold"
+            className="flex items-center gap-3 bg-card border border-border rounded-xl p-5 font-medium text-text transition-colors duration-300 hover:border-gold"
+            whileHover={{ x: 4, transition: { duration: 0.2, ease: "easeOut" } }}
+            whileTap={{ x: 2, transition: { duration: 0.1 } }}
           >
             <span className="text-xl">📜</span>
             <span>{cert}</span>

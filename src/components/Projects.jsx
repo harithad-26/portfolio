@@ -53,7 +53,9 @@ export default function Projects() {
           <Reveal
             key={project.title}
             delay={i * 100}
-            className="relative bg-card border border-border rounded-xl p-6 flex flex-col transition-all duration-300 hover:-translate-y-1.5 hover:border-gold hover:shadow-[0_20px_40px_rgba(196,154,60,0.08)]"
+            className="relative bg-card border border-border rounded-xl p-6 flex flex-col transition-[border-color,box-shadow] duration-300 hover:border-gold hover:shadow-[0_20px_40px_rgba(196,154,60,0.08)]"
+            whileHover={{ y: -6, transition: { duration: 0.2, ease: "easeOut" } }}
+            whileTap={{ y: -3, transition: { duration: 0.1 } }}
           >
             <span className="absolute top-4 right-6 font-heading text-5xl font-bold text-border pointer-events-none">
               {project.number}

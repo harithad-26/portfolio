@@ -41,7 +41,9 @@ export default function Contact() {
             delay={i * 100}
             as="a"
             href={href}
-            className="flex items-center gap-3 text-text transition-all duration-300 hover:translate-x-1 hover:text-gold"
+            className="flex items-center gap-3 text-text transition-colors duration-300 hover:text-gold"
+            whileHover={{ x: 4, transition: { duration: 0.2, ease: "easeOut" } }}
+            whileTap={{ x: 2, transition: { duration: 0.1 } }}
             {...(external && { target: "_blank", rel: "noopener noreferrer" })}
           >
             <Icon className="w-5 h-5 text-gold" />

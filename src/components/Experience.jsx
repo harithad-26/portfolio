@@ -45,10 +45,12 @@ export default function Experience() {
               as="li"
               delay={i * 100}
               className="group relative pl-10"
+              whileHover={{ x: 4, transition: { duration: 0.2, ease: "easeOut" } }}
+              whileTap={{ x: 2, transition: { duration: 0.1 } }}
             >
               <span className="absolute left-0 top-1.5 w-2.5 h-2.5 rounded-full bg-gold shadow-[0_0_0_3px_#0d1117]" />
 
-              <div className="bg-card border border-border rounded-xl p-6 transition-all duration-300 group-hover:border-gold group-hover:translate-x-1">
+              <div className="bg-card border border-border rounded-xl p-6 transition-colors duration-300 group-hover:border-gold">
                 <h3 className="font-heading text-lg font-semibold text-gold">
                   {role.org}
                 </h3>

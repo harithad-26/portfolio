@@ -67,20 +67,22 @@ export default function Hero() {
             variants={fadeUp}
             className="mt-10 flex flex-wrap items-center justify-center md:justify-start gap-4"
           >
-            <a
+            <motion.a
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-7 py-3 rounded-full bg-gold text-bg font-medium hover:bg-gold-hover transition-colors"
+              whileTap={{ scale: 0.97 }}
             >
               View Resume
-            </a>
-            <a
+            </motion.a>
+            <motion.a
               href="#contact"
               className="px-7 py-3 rounded-full border border-gold text-gold font-medium hover:bg-gold hover:text-bg transition-colors"
+              whileTap={{ scale: 0.97 }}
             >
               Contact Me
-            </a>
+            </motion.a>
           </motion.div>
 
           <motion.div

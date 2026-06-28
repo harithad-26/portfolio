@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import Section from "./Section";
 import Reveal from "./Reveal";
 
@@ -20,9 +21,16 @@ export default function Achievements() {
           <Reveal
             key={item.title}
             delay={i * 100}
-            className="achievement-card bg-card border-l-[3px] border-gold rounded-xl p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:border-l-4"
+            className="bg-card border-l-[3px] border-gold rounded-xl p-6 text-center transition-[border-left-width] duration-300 hover:border-l-4"
+            whileHover={{ y: -4, transition: { duration: 0.2, ease: "easeOut" } }}
+            whileTap={{ y: -2, transition: { duration: 0.1 } }}
           >
-            <span className="trophy-icon inline-block text-4xl">🏆</span>
+            <motion.span
+              className="inline-block text-4xl"
+              whileHover={{ scale: 1.15, rotate: -6, transition: { duration: 0.45, ease: "easeInOut" } }}
+            >
+              🏆
+            </motion.span>
             <h3 className="font-heading text-lg font-semibold text-text mt-4">
               {item.title}
             </h3>
