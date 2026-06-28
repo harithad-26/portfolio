@@ -116,16 +116,16 @@ export default function Hero() {
           initial={shouldReduceMotion ? "visible" : "hidden"}
           animate="visible"
         >
-          <div className="relative w-[220px] h-[220px]">
+          <div className="relative w-[290px] h-[290px]">
             <motion.div
-              className="absolute -inset-2.5 rounded-full border border-dashed border-gold/40"
+              className="absolute -inset-[13px] rounded-full border border-dashed border-gold/40"
               animate={shouldReduceMotion ? undefined : { rotate: 360 }}
               transition={
                 shouldReduceMotion ? undefined : { duration: 8, repeat: Infinity, ease: "linear" }
               }
             />
-            <div className="w-full h-full rounded-full border-[3px] border-gold bg-card flex items-center justify-center shadow-[0_0_40px_rgba(196,154,60,0.2)]">
-              <span className="font-heading text-gold text-[48px]">HD</span>
+            <div className="w-full h-full rounded-full border-[4px] border-gold bg-card flex items-center justify-center shadow-[0_0_50px_rgba(196,154,60,0.2)]">
+              <span className="font-heading text-gold text-[64px]">HD</span>
             </div>
           </div>
         </motion.div>
