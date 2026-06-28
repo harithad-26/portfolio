@@ -1,16 +1,16 @@
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 
 export default function Section({ id, title, children }) {
   return (
     <section id={id} className="bg-bg">
       <div className="mx-auto max-w-5xl px-6 py-20 md:py-28">
         {title && (
-          <ScrollFade
+          <Reveal
             as="h2"
             className="font-heading text-3xl md:text-4xl font-semibold text-gold mb-12 text-center"
           >
             {title}
-          </ScrollFade>
+          </Reveal>
         )}
         {children}
       </div>
