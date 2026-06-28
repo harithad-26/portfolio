@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 import { GitHubIcon, LinkedInIcon, MailIcon, PhoneIcon } from "./Icons";
 
 const ITEMS = [
@@ -36,7 +36,7 @@ export default function Contact() {
 
       <div className="flex flex-col items-center gap-4">
         {ITEMS.map(({ Icon, label, href, external }, i) => (
-          <ScrollFade
+          <Reveal
             key={label}
             delay={i * 100}
             as="a"
@@ -46,7 +46,7 @@ export default function Contact() {
           >
             <Icon className="w-5 h-5 text-gold" />
             {label}
-          </ScrollFade>
+          </Reveal>
         ))}
       </div>
     </Section>

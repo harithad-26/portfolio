@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 
 const STATS = [
   { value: "3+", label: "Internships" },
@@ -24,14 +24,14 @@ export default function About() {
 
       <div className="flex flex-wrap justify-center gap-6 mt-12">
         {STATS.map((stat, i) => (
-          <ScrollFade
+          <Reveal
             key={stat.label}
             delay={i * 100}
             className="text-center bg-card border border-border rounded-xl px-8 py-5 transition-colors duration-200 hover:border-gold"
           >
             <p className="font-heading text-3xl font-bold text-gold">{stat.value}</p>
             <p className="text-xs text-text-secondary mt-1">{stat.label}</p>
-          </ScrollFade>
+          </Reveal>
         ))}
       </div>
     </Section>

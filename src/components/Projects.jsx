@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 import { GitHubIcon } from "./Icons";
 
 const PROJECTS = [
@@ -50,7 +50,7 @@ export default function Projects() {
     <Section id="projects" title="Projects">
       <div className="grid gap-6 md:grid-cols-2">
         {PROJECTS.map((project, i) => (
-          <ScrollFade
+          <Reveal
             key={project.title}
             delay={i * 100}
             className="relative bg-card border border-border rounded-xl p-6 flex flex-col transition-all duration-300 hover:-translate-y-1.5 hover:border-gold hover:shadow-[0_20px_40px_rgba(196,154,60,0.08)]"
@@ -93,7 +93,7 @@ export default function Projects() {
                 →
               </span>
             </a>
-          </ScrollFade>
+          </Reveal>
         ))}
       </div>
     </Section>

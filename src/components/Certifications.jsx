@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 
 const CERTS = [
   "Megathil AI Interview Prep Program",
@@ -13,14 +13,14 @@ export default function Certifications() {
     <Section id="certifications" title="Certifications">
       <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto">
         {CERTS.map((cert, i) => (
-          <ScrollFade
+          <Reveal
             key={cert}
             delay={i * 100}
             className="flex items-center gap-3 bg-card border border-border rounded-xl p-5 font-medium text-text transition-all duration-300 hover:translate-x-1 hover:border-gold"
           >
             <span className="text-xl">📜</span>
             <span>{cert}</span>
-          </ScrollFade>
+          </Reveal>
         ))}
       </div>
     </Section>

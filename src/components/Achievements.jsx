@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 
 const ACHIEVEMENTS = [
   {
@@ -17,7 +17,7 @@ export default function Achievements() {
     <Section id="achievements" title="Achievements">
       <div className="grid gap-6 md:grid-cols-2">
         {ACHIEVEMENTS.map((item, i) => (
-          <ScrollFade
+          <Reveal
             key={item.title}
             delay={i * 100}
             className="achievement-card bg-card border-l-[3px] border-gold rounded-xl p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:border-l-4"
@@ -27,7 +27,7 @@ export default function Achievements() {
               {item.title}
             </h3>
             <p className="mt-2 text-sm text-text-secondary">{item.detail}</p>
-          </ScrollFade>
+          </Reveal>
         ))}
       </div>
     </Section>

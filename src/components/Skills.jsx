@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 
 const GROUPS = [
   {
@@ -21,7 +21,7 @@ export default function Skills() {
     <Section id="skills" title="Skills">
       <div className="grid gap-6 md:grid-cols-3">
         {GROUPS.map((group, i) => (
-          <ScrollFade
+          <Reveal
             key={group.label}
             delay={i * 100}
             className="bg-card border border-border rounded-xl p-6 transition-all duration-300 hover:-translate-y-1 hover:border-gold"
@@ -39,7 +39,7 @@ export default function Skills() {
                 </span>
               ))}
             </div>
-          </ScrollFade>
+          </Reveal>
         ))}
       </div>
     </Section>

@@ -1,5 +1,5 @@
 import Section from "./Section";
-import ScrollFade from "./ScrollFade";
+import Reveal from "./Reveal";
 
 const ROLES = [
   {
@@ -40,7 +40,7 @@ export default function Experience() {
 
         <ol className="space-y-12">
           {ROLES.map((role, i) => (
-            <ScrollFade
+            <Reveal
               key={role.title}
               as="li"
               delay={i * 100}
@@ -60,7 +60,7 @@ export default function Experience() {
                   ))}
                 </ul>
               </div>
-            </ScrollFade>
+            </Reveal>
           ))}
         </ol>
       </div>
