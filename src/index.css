@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0d1117;
+  --color-card: #161b22;
+  --color-pill: #21262d;
+  --color-border: #30363d;
+  --color-text: #e6edf3;
+  --color-text-secondary: #8b949e;
+  --color-gold: #c49a3c;
+  --color-gold-hover: #d4aa4c;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #30363d #0d1117;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+* {
+  outline-color: #c49a3c;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #c49a3c;
+  color: #0d1117;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c49a3c;
+}
+
+/* Scroll-triggered fade-up — used for section headings and cards */
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition-delay: var(--delay, 0ms);
+}
+
+.scroll-fade.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero entrance stagger */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-fade {
+  opacity: 0;
+  animation: fadeUp 0.7s ease-out forwards;
+}
+
+.hero-fade-name {
+  animation-delay: 0s;
+}
+
+.hero-fade-tagline {
+  animation-delay: 0.15s;
+}
+
+.hero-fade-buttons {
+  animation-delay: 0.3s;
+}
+
+.hero-fade-social {
+  animation-delay: 0.45s;
+}
+
+@keyframes fadeUpScale {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hero-photo {
+  opacity: 0;
+  animation: fadeUpScale 0.7s ease-out forwards;
+  animation-delay: 0.2s;
+}
+
+/* Floating decorative tech icons in the hero */
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.float-icon {
+  animation-name: float-y;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* Rotating dashed ring around the hero profile circle */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+/* Bouncing scroll-down arrow */
+@keyframes bounce-arrow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.bounce-arrow {
+  animation: bounce-arrow 1.5s ease infinite;
+}
+
+/* Navbar links — simple color transition, no backgrounds */
+.nav-link {
+  color: #8b949e;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #c49a3c;
+}
+
+/* Trophy icon shimmer on achievement card hover */
+@keyframes trophy-shimmer {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    filter: drop-shadow(0 0 0 rgba(196, 154, 60, 0));
+  }
+  50% {
+    transform: scale(1.15) rotate(-6deg);
+    filter: drop-shadow(0 0 14px rgba(196, 154, 60, 0.6));
+  }
+}
+
+.achievement-card:hover .trophy-icon {
+  animation: trophy-shimmer 0.9s ease;
+}
+
+/* Never let fade-in content get stuck invisible (reduced-motion, static renders, etc.) */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-fade,
+  .hero-fade,
+  .hero-photo {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
