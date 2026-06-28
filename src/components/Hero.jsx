@@ -40,7 +40,10 @@ export default function Hero() {
               : { duration, delay, repeat: Infinity, ease: "easeInOut" }
           }
         >
-          <Icon size={24} className="text-gold/[12%]" />
+          <Icon
+            size={24}
+            className="text-gold/30 drop-shadow-[0_0_6px_rgba(196,154,60,0.35)]"
+          />
         </motion.div>
       ))}
 
@@ -124,8 +127,12 @@ export default function Hero() {
                 shouldReduceMotion ? undefined : { duration: 8, repeat: Infinity, ease: "linear" }
               }
             />
-            <div className="w-full h-full rounded-full border-[4px] border-gold bg-card flex items-center justify-center shadow-[0_0_50px_rgba(196,154,60,0.2)]">
-              <span className="font-heading text-gold text-[64px]">HD</span>
+            <div className="w-full h-full rounded-full border-[4px] border-gold bg-card overflow-hidden shadow-[0_0_50px_rgba(196,154,60,0.2)]">
+              <img
+                src="/hero.jpeg"
+                alt="Haritha D"
+                className="w-full h-full object-cover object-[center_25%]"
+              />
             </div>
           </div>
         </motion.div>
